@@ -1,5 +1,5 @@
 import pandas as pd
-# Load the dataset (csv)
+## Load the dataset (csv)
 df = pd.read_csv("C:/Users/abc/Downloads/companies.csv")
 #Check for null/empty value
 #count missing values per column
